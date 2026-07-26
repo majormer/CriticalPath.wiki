@@ -18,7 +18,7 @@ No. The analysis is deterministic: a bounded scan of the world followed by a ste
 
 ### Does it work in multiplayer?
 
-Yes, with analysis performed by the host. A joined client will say so rather than show an inaccurate report. See [Multiplayer](Multiplayer).
+Yes. The host measures the factory and sends the report to you, so a joined client sees the full report, labelled as coming from the host. See [Multiplayer](Multiplayer).
 
 ### Does it work on dedicated servers?
 

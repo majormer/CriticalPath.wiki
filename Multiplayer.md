@@ -1,30 +1,36 @@
 # Multiplayer and Dedicated Servers
 
-Critical Path works in multiplayer, including dedicated servers. **The analysis is performed by the host.**
+Critical Path works in multiplayer, including dedicated servers. **The host measures the factory and sends the report to you.**
 
-## Why the panel refuses on a joined client
+![A report relayed from the host](CriticalPath-MultiplayerRelay.png)
 
-If you join someone else's game and open the panel, you will see:
+Open the panel as a joined client and you get the full report — PATH, BALANCE and PLAN — labelled **"from the host"**, so you always know where the reading came from.
 
-> **Production data is not available on this client**
-> Machine contents, storage levels and vehicle stations are tracked by the server, so Critical Path cannot measure this factory from a joined game. Open the panel on the host to get an accurate report.
+## Why the host does the measuring
 
-![The panel on a joined client](CriticalPath-MultiplayerClient.png)
+Machine inventories, storage levels, station contents and fluid buffers are all tracked by the server. A joined client can see buildings but reads empty values for their contents.
 
-This is deliberate, and it is not a bug.
+If the client analysed that itself the result would solve perfectly cleanly and be completely wrong — every machine would look starved, because from the client's point of view every machine *is* empty. That is worse than no answer, because you would act on it.
 
-Machine inventories, storage levels, station contents and fluid buffers are all server-side. A joined client can see buildings but reads empty or stale values for their contents. An analysis built from that data would solve perfectly cleanly and be confidently wrong — it would report a working factory as starved, because from the client's point of view every machine looks empty.
+So the client does not compute a report. It asks the host, which has the real numbers, and shows what comes back.
 
-A wrong report is worse than no report, because you would act on it. So the panel says what it cannot see instead of guessing.
+## What that means in practice
 
-## What to do instead
-
-Open the panel on the **host** — the machine running the save, or the dedicated server's own view. The report there is complete and accurate.
+- **You get the same report the host sees.** Nothing is summarised or trimmed for transmission.
+- **It is labelled as the host's reading**, because it is — measured there, and already a moment old by the time it reaches you.
+- **Press REFRESH to ask again.** The host shares one measurement with everyone who asks at around the same time, so several players refreshing at once costs it no more than one player would.
+- **The honesty rules carry across.** If the host's scan hit its limits, your copy says so too. Nothing is quietly tidied up in transit.
 
 ## Dedicated servers
 
-Critical Path runs on dedicated servers and analyses the world correctly there. Install it on the server as well as on clients, and keep the versions matched.
+Fully supported — this is the case the feature was built and tested against. Install Critical Path on the server as well as on clients.
+
+## If the host has an older version
+
+You will see a message saying the host cannot send a report. That means the host is running a build of Critical Path from before host-to-client reports existed. Ask them to update, or open the panel on the host machine.
+
+Keeping versions matched between server and clients avoids this, and a range of other mismatches.
 
 ## Performance
 
-Analysis happens off the game thread. Opening or refreshing the panel costs a brief moment on the game thread to read the world — on a very large factory, roughly a tenth of a second — and the solving happens in the background. Nothing re-runs on a timer; a report is only produced when you ask for one.
+The host reads the world and then does the heavy solving in the background. On a very large factory the reading step costs it roughly a tenth of a second, once, when somebody asks. Nothing runs on a timer — a report is produced only when a player requests one.

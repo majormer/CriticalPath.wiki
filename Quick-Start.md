@@ -33,6 +33,10 @@ The bar along the bottom is the summary verdict. If it is blue it is telling you
 - Want to know what to build next, in order? Open [PLAN](Plan-Tab).
 - Want to know whether a specific line is keeping up? Open [BALANCE](Balance-Tab) and filter for the item.
 
+## Playing on a server?
+
+Open the panel exactly the same way. The host measures the factory and sends the report to you — the header will say **"from the host"**. See [Multiplayer](Multiplayer).
+
 ## Refreshing
 
 The world keeps running while the panel is open, so a report is a snapshot. Press **REFRESH** in the panel header to re-measure. The header shows how old the current reading is.

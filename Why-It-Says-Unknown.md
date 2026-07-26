@@ -24,7 +24,7 @@ Some factory topologies do not converge to a stable answer. The derived values a
 
 ### A joined multiplayer client
 
-See [Multiplayer](Multiplayer). The client refuses outright rather than reporting on data it cannot see.
+Not any more, in the usual case — the host sends its report to you. See [Multiplayer](Multiplayer). The one time you will still see a refusal is a host running a version too old to send one, which says exactly that.
 
 ## What is *not* unknown
 

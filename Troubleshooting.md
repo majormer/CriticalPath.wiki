@@ -6,9 +6,9 @@
 - Confirm the mod is loaded — the main menu lists the loaded mod count.
 - Critical Path needs **SML 3.12+** on **Satisfactory 1.2**.
 
-## It says production data is not available
+## It says the host cannot send a report
 
-You are a joined client in someone else's session. This is expected — see [Multiplayer](Multiplayer). Open the panel on the host.
+The host is running a version of Critical Path from before host-to-client reports existed. Ask them to update, or open the panel on the host machine. See [Multiplayer](Multiplayer).
 
 ## A part shows red but the factory looks fine
 
