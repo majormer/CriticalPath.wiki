@@ -20,9 +20,9 @@ The panel opens on the **PATH** tab, showing your current Space Elevator phase o
 
 Work down the list:
 
-- Rows with a green thumb are **delivered** — nothing to do.
-- Rows in blue are **not built yet** — ordinary outstanding work.
-- Rows in red **need a fix** — a line exists and has stopped.
+- Rows with a green thumb are **delivered** - nothing to do.
+- Rows in blue are **not built yet** - ordinary outstanding work.
+- Rows in red **need a fix** - a line exists and has stopped.
 - Rows in violet are **waiting on research**.
 
 The bar along the bottom is the summary verdict. If it is blue it is telling you the next steps; if it is red, something in your factory has actually broken.
@@ -35,7 +35,7 @@ The bar along the bottom is the summary verdict. If it is blue it is telling you
 
 ## Playing on a server?
 
-Open the panel exactly the same way. The host measures the factory and sends the report to you — the header will say **"from the host"**. See [Multiplayer](Multiplayer).
+Open the panel exactly the same way. The host measures the factory and sends the report to you - the header will say **"from the host"**. See [Multiplayer](Multiplayer).
 
 ## Refreshing
 

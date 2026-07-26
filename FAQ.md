@@ -10,7 +10,7 @@ Yes. It stores nothing in your save. Uninstalling leaves the save exactly as it 
 
 ### Does it cheat, or reveal things I have not unlocked?
 
-It reports on your own factory and your own objectives. It will tell you that a recipe you need is not researched yet — which the game already tells you — but it does not reveal map contents, unexplored resources, or anything you could not see yourself.
+It reports on your own factory and your own objectives. It will tell you that a recipe you need is not researched yet - which the game already tells you - but it does not reveal map contents, unexplored resources, or anything you could not see yourself.
 
 ### Does it use AI?
 

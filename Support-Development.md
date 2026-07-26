@@ -17,4 +17,4 @@ If Critical Path is useful to you, you can support development on **[Ko-fi](http
 
 Critical Path uses AI-assisted development. AI tools assist with investigation, drafting, refactoring, documentation and debugging. Design decisions, testing, release preparation and maintenance remain the responsibility of the maintainer.
 
-The mod itself contains no AI at runtime — the analysis is deterministic and reproducible.
+The mod itself contains no AI at runtime - the analysis is deterministic and reproducible.

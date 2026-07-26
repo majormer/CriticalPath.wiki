@@ -3,7 +3,7 @@
 ## The panel will not open
 
 - Check the keybinding under **Options → Keybindings → Critical Path**. The default is **F10**.
-- Confirm the mod is loaded — the main menu lists the loaded mod count.
+- Confirm the mod is loaded - the main menu lists the loaded mod count.
 - Critical Path needs **SML 3.12+** on **Satisfactory 1.2**.
 
 ## It says the host cannot send a report
@@ -12,7 +12,7 @@ The host is running a version of Critical Path from before host-to-client report
 
 ## A part shows red but the factory looks fine
 
-Red means a line exists and is not running. Expand the row: it will name the machine and the condition — starved, output blocked, unpowered, or jammed by an item it cannot use.
+Red means a line exists and is not running. Expand the row: it will name the machine and the condition - starved, output blocked, unpowered, or jammed by an item it cannot use.
 
 Belt jams are the most commonly missed one. A full belt whose leading item is something the machine cannot accept will starve that machine permanently, because nothing behind it can pass either.
 
@@ -22,7 +22,7 @@ The report is a snapshot. Press **REFRESH** in the panel header to re-measure; t
 
 ## It says only part of my factory was checked
 
-The scan hit a collection limit. The report tells you how many buildings were examined out of how many exist. The analysis remains correct for what it measured — it simply does not claim to have seen everything.
+The scan hit a collection limit. The report tells you how many buildings were examined out of how many exist. The analysis remains correct for what it measured - it simply does not claim to have seen everything.
 
 ## A rate says unknown instead of a number
 

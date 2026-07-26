@@ -10,13 +10,13 @@ A factory tool that guesses is worse than useless, because a confident number ge
 
 Trains, trucks and drones move goods in batches, not as continuous throughput. Critical Path knows the route is connected and carrying, but does not claim a rate:
 
-> Vehicle route connected — delivery rate unknown because throughput is not yet measured
+> Vehicle route connected - delivery rate unknown because throughput is not yet measured
 
 Any item whose supply crosses such a route is marked not-known rather than being given a plausible-looking figure.
 
 ### A scan that hit its limit
 
-Very large factories can exceed the collection limits. When that happens the report says so — it will tell you how many buildings were examined out of how many exist — instead of presenting a partial scan as a complete one.
+Very large factories can exceed the collection limits. When that happens the report says so - it will tell you how many buildings were examined out of how many exist - instead of presenting a partial scan as a complete one.
 
 ### A solve that did not settle
 
@@ -24,7 +24,7 @@ Some factory topologies do not converge to a stable answer. The derived values a
 
 ### A joined multiplayer client
 
-Not any more, in the usual case — the host sends its report to you. See [Multiplayer](Multiplayer). The one time you will still see a refusal is a host running a version too old to send one, which says exactly that.
+Not any more, in the usual case - the host sends its report to you. See [Multiplayer](Multiplayer). The one time you will still see a refusal is a host running a version too old to send one, which says exactly that.
 
 ## What is *not* unknown
 

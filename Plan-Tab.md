@@ -19,7 +19,7 @@ Every item states what it feeds, individually:
          + Neural-Quantum Processor → for AI Expansion Server
 ```
 
-Items that are objective parts in their own right say so instead — "→ for the Assembly elevator phase" — so you can tell a deliverable from an ingredient at a glance.
+Items that are objective parts in their own right say so instead - "→ for the Assembly elevator phase" - so you can tell a deliverable from an ingredient at a glance.
 
 ## Fix steps
 
@@ -33,6 +33,6 @@ Research that gates a later step appears as its own numbered **Unlock:** step, i
 5) Unlock: Spatial Energy Regulation (milestone) → makes Ballistic Warp Drive, Singularity Cell buildable
 ```
 
-This appears only when the plan can *prove* the timing — that is, when the research is one of your tracked objectives and everything it still requires is already a step in this plan. When that cannot be shown, the part is listed separately as not covered by the plan rather than given an invented position.
+This appears only when the plan can *prove* the timing - that is, when the research is one of your tracked objectives and everything it still requires is already a step in this plan. When that cannot be shown, the part is listed separately as not covered by the plan rather than given an invented position.
 
-Because locked recipes are read from the game itself, the plan can also see what a part will need *after* it unlocks. A milestone that unlocks both a part and an ingredient that part consumes will show both, in order — so the second line is not a surprise after you finish the research.
+Because locked recipes are read from the game itself, the plan can also see what a part will need *after* it unlocks. A milestone that unlocks both a part and an ingredient that part consumes will show both, in order - so the second line is not a surprise after you finish the research.
