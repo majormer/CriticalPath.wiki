@@ -20,7 +20,7 @@ Very large factories can exceed the collection limits. When that happens the rep
 
 ### A solve that did not settle
 
-Some factory topologies do not converge to a stable answer. The derived values are still shown, but individually marked as not known, rather than presented as measurement.
+Some factory topologies do not converge to a stable answer. Only the affected transport network is marked as not known. Independent networks that settled keep their measured results instead of the whole factory being blanked by one difficult loop.
 
 ### A joined multiplayer client
 

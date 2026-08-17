@@ -4,7 +4,7 @@
 
 - Check the keybinding under **Options → Keybindings → Critical Path**. The default is **F10**.
 - Confirm the mod is loaded - the main menu lists the loaded mod count.
-- Critical Path needs **SML 3.12+** on **Satisfactory 1.2**.
+- Critical Path needs **SML 3.12+**. Version 1.0.2 is built for **Satisfactory 1.2.4**.
 
 ## It says the host cannot send a report
 

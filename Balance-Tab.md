@@ -1,6 +1,6 @@
 # BALANCE
 
-Every line feeding your objective: what it makes, what arrives, and how long your stock lasts.
+Every production line in your factory: what it makes, what arrives, and how long your stock lasts. Lines feeding your current objective appear first unless you choose alphabetical sorting.
 
 ![The Balance tab](CriticalPath-Balance.png)
 
@@ -30,6 +30,9 @@ Built capacity does not drop when a machine stalls - it describes what you built
 Above the bars you may see a plain-language summary, for example:
 
 - **NOTHING IS USING THIS** - it is only filling storage right now
+- **DRAWING FROM STORAGE** - no machine currently makes the item, but stored stock is feeding the line
+- **NOT REACHING MACHINES** - enough production exists, but the route is not distributing it to every consumer
+- **COLLECTED IN THE WORLD** - the item is gathered rather than manufactured, so there is no production line to build
 - **PRODUCER ISSUES** - with counts of what is starved, output-blocked, or unpowered
 
 Counts that are zero are omitted, so you only read conditions that are actually present.
